@@ -1,4 +1,4 @@
-# Pyxis v1.1.0
+# Pyxis v1.2.0
 
 **Pyxis** (πυξίς, Greek for "box") is a 3D explorer for the **Mandelbox family**: Tom Lowe's Mandelbox, Graeme McLaren's ABox mods, the Kali box and its variants, Mandelbox Vary Scale 4D, and seven box formulas from the Fragmentarium (FragM) examples: Kali's Kalibox, Knighty's MandalayBox, DarkBeam's SurfBox, Aexion's SphereBox 4D and TetraBox, iRyanBell's PetraBox and CozyG's ABox Inverse Cylinder. It is a sibling of [Kyma](https://github.com/snicker02/Kyma) (Amazing Surf) and [Eidos](https://github.com/snicker02/Eidos) (KIFS), and is built on the shared [Organon](https://github.com/snicker02/Organon) engine.
 
@@ -100,6 +100,9 @@ The engine provides the rest; see [Organon's README](https://github.com/snicker0
 - surface, path traced and volumetric rendering
 - Deep Zoom
 - three lights, HDR environments, ground, materials and textures
+- gradients, including **Iris Library…** and **🎲 Random**: pick from the shared [Iris](https://snicker02.github.io/Iris/)
+  gradient library (your saved gradients plus 6,000+ community gradients). The pick is stored in the scene, so
+  projects and discovery strings render the same offline
 - repetition
 - Evolve / Rebirth / mutation grid
 - the keyframe sequencer
@@ -140,6 +143,11 @@ core/                 → Organon (git submodule)
 ```
 
 ## Changelog
+
+### 1.2.0
+- Organon 1.2.0 engine: **Iris Library…** and **🎲 Random** under Gradient pick from the shared Iris gradient library. The pick is stored in the scene.
+- Organon 1.1.0's Mandelbulber-import fix for rotations at gimbal lock (β = ±90°) comes along with it.
+- Existing presets, links and projects render the same.
 
 ### 1.1.0
 - Seven formulas from the Fragmentarium (FragM) examples: Kalibox, MandalayBox / Pseudo-MandalayBox, SurfBox, SphereBox 4D, TetraBox, PetraBox, ABox Inverse Cylinder — checked against the original `.frag` code.
