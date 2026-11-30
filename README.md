@@ -181,5 +181,5 @@ Created with help from Claude AI.
 ## UI themes & export file names
 
 - **Theme picker** (the ◐ button, bottom-left; a tab on the view edge on phones): Default, Dark, Grey, Midnight, Light, Sepia, Contrast. The choice is shared by every snicker02 app, so you only pick it once.
-- **Image exports** are named `Pyxis YYMMDDHHmm.png`; a second export in the same minute gets ` 2` added.
+- **Image and video exports** are named `Pyxis YYMMDDHHmm.<ext>` (png, jpg, webm, mp4…); a second export in the same minute gets ` 2` added.
 - Both come from the shared `snicker-ui.js`.
