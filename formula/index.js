@@ -12,7 +12,7 @@ import { PRESET_GROUPS } from './scenes.js';
 import { importFract } from './mbimport.js';
 import { setupUI } from './ui.js';
 
-export const VERSION = '1.3.0';
+export const VERSION = '1.4.0';
 
 const formula = {
   id: 'pyxis',
@@ -31,6 +31,7 @@ const formula = {
 
   // Presets (scenes.js), grouped in the menu.
   presets: BIOMES,
+  thumbs: 'thumbs/',   // their pictures: python3 core/tools/thumbs.py . after adding one
   presetGroups: PRESET_GROUPS.map(([label, g]) => [label, k => BIOMES[k].group === g]),
   firstPreset: 'classic',
   // Every formula control goes back to its default when a preset is picked, so
