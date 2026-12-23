@@ -174,5 +174,12 @@ ok(pj.params.cuboidOn === true && pj.keyframes.length === 1, 'project round trip
 for (let i = 0; i < 30; i++) { const e = L.evolve({ ...D, boxVariant: i % 13 }); ok(Object.keys(e).every(k => L.PARAM_BY_ID.get(k)?.mutate), 'evolve touches mutable params only'); }
 for (const V of [0, 4, 8]) { const rb = L.rebirth({ ...D, ...L.VARIANT_DEFAULTS[V] }, 6); ok(rb && rb.values.boxVariant === V, `rebirth keeps formula ${V}`); }
 
+section('preset pictures');
+{
+  const fs = await import('node:fs'), { F } = await import('../core/engine/formula.js');
+  const none = Object.keys(F.presets).filter(k => !fs.existsSync(new URL(`../thumbs/${k}.jpg`, import.meta.url)));
+  ok(!none.length, `every preset has a picture (missing: ${none.join(', ') || 'none'})`);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
