@@ -144,6 +144,11 @@ core/                 → Organon (git submodule)
 
 ## Changelog
 
+### 1.3.0
+- Desktop now runs on **snicker-kit**, the shared snicker02 control system, like Kyma and Eidos (Organon 1.7.2). Every panel group becomes a floating palette beside the viewer, with compact fields, starred settings and search. The top bar is the standard one: Theme, Open project, Export at any size, Undo / Redo, Random = Rebirth, Reset, Record Video, Shelf, Fullscreen, Help.
+- Phones use the kit's docked view with tabs, with the drag/arrow splitter between view and tools.
+- Organon 1.3–1.6 opt-in engine options come along with it; Pyxis doesn't turn them on, so existing presets, links and projects render the same.
+
 ### 1.2.0
 - Organon 1.2.0 engine: **Iris Library…** and **🎲 Random** under Gradient pick from the shared Iris gradient library. The pick is stored in the scene.
 - Organon 1.1.0's Mandelbulber-import fix for rotations at gimbal lock (β = ±90°) comes along with it.
