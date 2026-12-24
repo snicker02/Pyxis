@@ -1,4 +1,4 @@
-# Pyxis v1.4.0
+# Pyxis v1.5.0
 
 **Pyxis** (πυξίς, Greek for "box") is a 3D explorer for the **Mandelbox family**: Tom Lowe's Mandelbox, Graeme McLaren's ABox mods, the Kali box and its variants, Mandelbox Vary Scale 4D, and seven box formulas from the Fragmentarium (FragM) examples: Kali's Kalibox, Knighty's MandalayBox, DarkBeam's SurfBox, Aexion's SphereBox 4D and TetraBox, iRyanBell's PetraBox and CozyG's ABox Inverse Cylinder. It is a sibling of [Kyma](https://github.com/snicker02/Kyma) (Amazing Surf) and [Eidos](https://github.com/snicker02/Eidos) (KIFS), and is built on the shared [Organon](https://github.com/snicker02/Organon) engine.
 
@@ -50,6 +50,15 @@ Controls show only for the formulas that use them. They cover:
 - Julia mode and c multipliers
 
 The formula is drawn in Mandelbulber's own frame (Z up), stood upright by the default object rotation, so imported cameras land where they did in Mandelbulber.
+
+## Photo
+
+Press **Photo** under the picture. It moves in on part of the fractal, lights it from the side, focuses, sets the exposure and puts a soft backdrop behind it in colors that suit the gradient. The picture clears up while you hold still; the heaviest formulas take longest.
+
+- **Double-click** (double-tap on a phone) what should be sharp. The focus stays on it as you turn.
+- Photo stays on when you pick another preset, Evolve or press Surprise me. Press it again to put your earlier view and look back.
+- **Full → Render Mode → Photo Look** has the settings: light through thin parts and how deep it reaches, fine surface grain, wet sheen, background lights and colors, and film grain. Lens blur is *Color & Lens → Depth Focus*, and brightness is *Exposure*.
+- Photo turns off materials, the ground, the environment image, Deep Zoom and Lights 2 and 3. With materials or a ground turned back on, light no longer passes through thin parts and the surface grain and sheen are skipped.
 
 ## Mandelbulber import
 
@@ -148,6 +157,7 @@ core/                 → Organon (git submodule)
 
 ## Changelog
 
+- **1.5.0** — New **Photo** button: turns any fractal into a close-up photograph, with real lens blur, light glowing through thin parts and soft lights in the background. Press it again to go back to the normal view. Also new: press **Lights** in the top bar to drag the lights in the view.
 - **1.4.0** — Pyxis now opens in **Simple**: pick a preset by its picture, then use *More like this*, *Evolve* or *Surprise me* to grow it. **My setup** shows only the settings you tick, and **Full** has everything as before. Evolve no longer drifts out of view.
 
 ### 1.3.0
