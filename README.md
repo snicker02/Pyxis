@@ -1,4 +1,4 @@
-# Pyxis v1.5.0
+# Pyxis v1.5.1
 
 **Pyxis** (πυξίς, Greek for "box") is a 3D explorer for the **Mandelbox family**: Tom Lowe's Mandelbox, Graeme McLaren's ABox mods, the Kali box and its variants, Mandelbox Vary Scale 4D, and seven box formulas from the Fragmentarium (FragM) examples: Kali's Kalibox, Knighty's MandalayBox, DarkBeam's SurfBox, Aexion's SphereBox 4D and TetraBox, iRyanBell's PetraBox and CozyG's ABox Inverse Cylinder. It is a sibling of [Kyma](https://github.com/snicker02/Kyma) (Amazing Surf) and [Eidos](https://github.com/snicker02/Eidos) (KIFS), and is built on the shared [Organon](https://github.com/snicker02/Organon) engine.
 
@@ -157,6 +157,7 @@ core/                 → Organon (git submodule)
 
 ## Changelog
 
+- **1.5.1** — The credit line in the app now also names **Krzysztof Marczak**, the author of [Mandelbulber](https://github.com/buddhi1980/mandelbulber2) (the README already did).
 - **1.5.0** — New **Photo** button: turns any fractal into a close-up photograph, with real lens blur, light glowing through thin parts and soft lights in the background. Press it again to go back to the normal view. Also new: press **Lights** in the top bar to drag the lights in the view.
 - **1.4.0** — Pyxis now opens in **Simple**: pick a preset by its picture, then use *More like this*, *Evolve* or *Surprise me* to grow it. **My setup** shows only the settings you tick, and **Full** has everything as before. Evolve no longer drifts out of view.
 
